@@ -1,0 +1,74 @@
+{
+  "approval": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9277,
+      "precision": 0.9277,
+      "recall": 1.0,
+      "f1": 0.9625,
+      "roc_auc": 0.7035
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.9277,
+      "precision": 0.9277,
+      "recall": 1.0,
+      "f1": 0.9625,
+      "roc_auc": 0.755
+    },
+    {
+      "model": "Gradient Boosting",
+      "accuracy": 0.9231,
+      "precision": 0.9287,
+      "recall": 0.9934,
+      "f1": 0.9599,
+      "roc_auc": 0.6851
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.92,
+      "precision": 0.9298,
+      "recall": 0.9884,
+      "f1": 0.9582,
+      "roc_auc": 0.7023
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.9185,
+      "precision": 0.931,
+      "recall": 0.9851,
+      "f1": 0.9573,
+      "roc_auc": 0.7035
+    }
+  ],
+  "risk": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.8492,
+      "precision": 0.9412,
+      "recall": 0.8185,
+      "f1": 0.8431
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.8492,
+      "precision": 0.9412,
+      "recall": 0.8185,
+      "f1": 0.8431
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.8462,
+      "precision": 0.9298,
+      "recall": 0.8182,
+      "f1": 0.8417
+    },
+    {
+      "model": "Gradient Boosting",
+      "accuracy": 0.8415,
+      "precision": 0.9132,
+      "recall": 0.8183,
+      "f1": 0.84
+    }
+  ]
+}
